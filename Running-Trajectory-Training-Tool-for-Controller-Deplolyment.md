@@ -35,3 +35,11 @@ git clone https://github.com/CIRCLES-consortium/algos-stack.git && \
 cd algos-stack && git checkout setpoint_rahul && cd .. && \
 cd trajectory_training && git checkout ros-controller && cd ~/catkin_ws/ && catkin_make
 ```
+
+## Running a test installation
+
+```
+cd ~/catkin_ws/src/trajectory_training && ./trajectory_script.sh
+```
+
+Output logs, associated figures, and results will be stored in `~/catkin_ws/src/trajectory_training/data/simulate`.
