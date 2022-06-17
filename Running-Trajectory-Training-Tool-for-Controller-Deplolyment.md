@@ -1,4 +1,4 @@
-# Deploying A Controller in Simulink
+# Deploying A Controller in Simulation
 ------------------------------------
 ## Set up
 ### ROS installation
